@@ -28,3 +28,8 @@ In the `tools` folder, there are a `Dockerfile` and a `deployment.yaml` for K8s 
 You can control how many replicas are running. The environment variables can be put in `deployment.yaml` or create a configMap.
 
 
+## Metrics
+
+Metrics and visualisation can be seen in the dashboard: https://data.loadflux.io/orgs/26b5fecda97dcd91/dashboards/04d9260254b70000
+
+You have to login first. The user name and password
