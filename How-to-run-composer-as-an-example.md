@@ -32,4 +32,4 @@ You can control how many replicas are running. The environment variables can be 
 
 Metrics and visualisation can be seen in the dashboard: https://data.loadflux.io/orgs/26b5fecda97dcd91/dashboards/04d9260254b70000
 
-You have to login first. The user name and password
+You have to login first. The user name and password can be found int LastPass shared folder: `comopser-loadflux.txt`.
