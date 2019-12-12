@@ -30,6 +30,11 @@ Change `COMPOSER_USERS` in `.env` file. This variable is to control how many use
 In the `./tools` folder, there are a `Dockerfile` and a `deployment.yaml` for K8s deployment.
 You can control how many replicas are running. The environment variables can be put in `deployment.yaml` in line or create a configMap. You decide it.
 
+### run in AWS
+
+We have a Fargate cluster in AWS sandbox account. I built a docker image in dockerhub: `chaoyangnz
+/loadflux-stuff-composer`. Devops can help run it in Fargate given you provide the image and enviornment variables.
+
 
 ## Metrics
 
