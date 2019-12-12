@@ -22,6 +22,8 @@ Change `COMPOSER_USERS` in `.env` file. This variable is to control how many use
 
 ```DEBUG=loadflux:* ts-node examples/main.ts```
 
+> NOTE: I run 100 users (set COMPOSER_USERS to 100) in my laptop, so you can have a try, just in case you can hear the sound from the fan.
+
 ### run in GCP
 
 In the `tools` folder, there are a `Dockerfile` and a `deployment.yaml` for K8s deployment.
