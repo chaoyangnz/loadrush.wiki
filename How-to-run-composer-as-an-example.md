@@ -10,7 +10,7 @@
 
 ### set environment variables
 
-the simple way is to put a `.env` under the repo root, you can get it from LastPass shared folder, the file name is `composer-loadflux.env`. rename it and put it under the repo root.
+the simple way is to put a `.env` under the repo root, you can get it from LastPass shared folder, the note is `composer-load-test`. rename it and put it under the repo root.
 
 Change the values of these env vars if you need, for example, you want to run against different environment or change OAuth client ID etc.
 
@@ -32,4 +32,4 @@ You can control how many replicas are running. The environment variables can be 
 
 Metrics and visualisation can be seen in the dashboard: https://data.loadflux.io/orgs/26b5fecda97dcd91/dashboards/04d9260254b70000
 
-You have to login first. The user name and password can be found int LastPass shared folder: `comopser-loadflux.txt`.
+You have to login first. The user name and password can be found int LastPass shared folder: `composer-load-test`.
