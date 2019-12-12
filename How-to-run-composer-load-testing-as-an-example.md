@@ -3,7 +3,7 @@
 
 `git clone https://github.com/loadflux/loadflux.git`
 
-### install npm
+### install npm packages
 
 `npm run install`
 
