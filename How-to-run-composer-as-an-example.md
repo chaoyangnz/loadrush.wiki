@@ -12,9 +12,19 @@
 
 the simple way is to put a `.env` under the repo root, you can get it from LastPass shared folder, the file name is `composer-loadflux.env`. rename it and put it under the repo root.
 
+Change the values of these env vars if you need, for example, you want to run against different environment or change OAuth client ID etc.
+
+
+
 ### run
 
-Change how many users you are going to run in `examples/main.ts` Line 7. It is suggested to set it to 20, and open multiple command lines to run the below command:
+Change `COMPOSER_USERS` in `.env` file. This variable is to control how many users you'd like to simulate. It is suggested to set it to 20, and open multiple command lines to run the below command:
 
 ```DEBUG=loadflux:* ts-node examples/main.ts```
+
+### run in GCP
+
+In the `tools` folder, there are a `Dockerfile` and a `deployment.yaml` for K8s deployment.
+You can control how many replicas are running. The environment variables can be put in `deployment.yaml` or create a configMap.
+
 
