@@ -10,7 +10,7 @@
 
 ### set environment variables
 
-the simple way is to put a `.env` under the repo root, you can get it from LastPass shared folder, the note is `composer-load-test`. rename it and put it under the repo root.
+the simple way is to put a `.env` under the repo root, you can get it from LastPass shared folder, the note is `composer-load-test`. Put these variables to `.env` under the repo root.
 
 Change the values of these env vars if you need, for example, you want to run against different environment or change OAuth client ID etc.
 
