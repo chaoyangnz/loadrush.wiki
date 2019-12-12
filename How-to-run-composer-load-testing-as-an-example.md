@@ -1,8 +1,9 @@
-## check out this repo
+## Preparation
+### check out this repo
 
 `git clone https://github.com/loadflux/loadflux.git`
 
-## install npm
+### install npm
 
 `npm run install`
 
